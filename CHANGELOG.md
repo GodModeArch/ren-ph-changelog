@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **Broker profiles now show the broker's property listings,** filterable by property type and city, plus the homes they have sold on REN.PH. Sold listings never show a price.
+- **Broker profiles now have About and Areas served sections.** Each area served links to that city's BIR zonal values page.
+- **Brokers can show Viber and WhatsApp on their profile,** and their PRC license number once REN.PH has reviewed their PRC ID.
+
 ## [3.2.4] - 2026-11-05
 
 ### Fixed
