@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Broker profiles now show the broker's property listings,** filterable by property type and city, plus the homes they have sold on REN.PH. Sold listings never show a price.
 - **Broker profiles now have About and Areas served sections.** Each area served links to that city's BIR zonal values page.
 - **Brokers can show Viber and WhatsApp on their profile,** and their PRC license number once REN.PH has reviewed their PRC ID.
+- **Brokers can mark a live listing reserved, available again, sold or withdrawn** from their dashboard. Selling or withdrawing a listing frees its slot for the next listing waiting to go live.
+
+### Changed
+- **Edits to a live listing, and new photos on it, are checked against the broker's other listings,** so a live listing cannot be edited into a copy of another one.
+- **Listing photos no longer carry the broker's account id in their web address,** and the photo store can no longer be browsed as a list.
 
 ## [3.2.4] - 2026-11-05
 
