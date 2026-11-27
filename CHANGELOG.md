@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Broker profiles now have About and Areas served sections.** Each area served links to that city's BIR zonal values page.
 - **Brokers can show Viber and WhatsApp on their profile,** and their PRC license number once REN.PH has reviewed their PRC ID.
 - **Brokers can mark a live listing reserved, available again, sold or withdrawn** from their dashboard. Selling or withdrawing a listing frees its slot for the next listing waiting to go live.
+- **Listings now expire after 90 days,** and the next listing waiting to go live takes the freed slot within the hour.
+- **Live listings now have their own sitemap,** so search engines find new listings without crawling broker pages first.
 
 ### Changed
 - **Edits to a live listing, and new photos on it, are checked against the broker's other listings,** so a live listing cannot be edited into a copy of another one.
