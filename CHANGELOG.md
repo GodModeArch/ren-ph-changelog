@@ -7,7 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-11-29
+
 ### Added
+- **Brokers can now post property listings on REN.PH.** Each listing gets its own page with photos, key facts, the asking price next to the area's BIR zonal value, estimated closing costs, and the project's LTS record where there is one.
+- **Posting starts with a one-time PRC ID review.** Once REN.PH has reviewed a broker's PRC ID, a listing they mark ready goes live straight away, up to 10 live listings at a time.
+- **Duplicate listings are blocked before they go live.**
+- **Broker profiles can now list languages, specialties and the cities the broker serves,** with a completeness meter that shows what is left to fill in.
+- **A new page, Listing on REN.PH, explains who can post,** what a listing page shows and what stays private.
 - **Broker profiles now show the broker's property listings,** filterable by property type and city, plus the homes they have sold on REN.PH. Sold listings never show a price.
 - **Broker profiles now have About and Areas served sections.** Each area served links to that city's BIR zonal values page.
 - **Brokers can show Viber and WhatsApp on their profile,** and their PRC license number once REN.PH has reviewed their PRC ID.
@@ -16,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Live listings now have their own sitemap,** so search engines find new listings without crawling broker pages first.
 
 ### Changed
+- **The Terms and Privacy pages now cover listings,** including what a PRC ID review stores and how to withdraw consent.
 - **Edits to a live listing, and new photos on it, are checked against the broker's other listings,** so a live listing cannot be edited into a copy of another one.
 - **Listing photos no longer carry the broker's account id in their web address,** and the photo store can no longer be browsed as a list.
 
