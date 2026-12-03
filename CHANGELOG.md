@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **Listing pages now show price per sqm in whole pesos,** and the BIR Department Order number reads correctly.
+
 ## [4.1.3] - 2026-12-03
 
 ### Fixed
