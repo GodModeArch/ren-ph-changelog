@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **Answers to the questions on broker profiles are now part of the page itself,** so search engines and screen readers get them without a click.
+
 ## [4.1.1] - 2026-12-03
 
 ### Fixed
