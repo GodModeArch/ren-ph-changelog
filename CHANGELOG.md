@@ -8,8 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Fixed
-- **Answers to the questions on broker profiles are now part of the page itself,** so search engines and screen readers get them without a click.
 - **Large phone photos of a PRC ID now upload when claiming a profile or applying to post listings.** A file that cannot be used now shows a clear message.
+
+## [4.1.2] - 2026-12-03
+
+### Fixed
+- **Answers to the questions on broker profiles are now part of the page itself,** so search engines and screen readers get them without a click.
 
 ## [4.1.1] - 2026-12-03
 
