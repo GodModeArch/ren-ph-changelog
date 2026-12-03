@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.1.3] - 2026-12-03
+
 ### Fixed
 - **Large phone photos of a PRC ID now upload when claiming a profile or applying to post listings.** A file that cannot be used now shows a clear message.
 
