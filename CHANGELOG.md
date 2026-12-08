@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - **Listing pages now show price per sqm in whole pesos,** and the BIR Department Order number reads correctly.
+
+## [4.1.4] - 2026-12-08
+
+### Fixed
 - **Uploading a PRC ID, profile photo, listing photo or realty logo no longer fails for some brokers.** Our security filter was blocking some uploads by mistake.
 - **A failed photo upload now says what went wrong.** It no longer asks you to check your connection when the connection was fine.
 
